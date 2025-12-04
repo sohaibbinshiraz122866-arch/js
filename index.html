@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS</title>
+</head>
+<body>
+     
+     <button class="onBtn">on bulb</button>
+     <button class="offBtn">off bulb</button> <br>
+    <img class="bulb" src="./images/offlight.png..jpg" alt="">
+
+  <script>
+  
+ let onButton = document.querySelector(`.onBtn`)
+ let bulb = document.querySelector(`.bulb`)
+
+ function turnOnLight(){
+  bulb.src ="./images/onlight.png.jpg"
+ }
+
+
+ onButton.addEventListener(`click`,turnOnLight)
+ 
+ 
+ let offButton = document.querySelector(`.offBtn`)
+
+ function turnOffLight(){
+ bulb.src ="./images/offlight.png..jpg"
+
+ }
+
+
+ offButton.addEventListener(`click`,turnOffLight)
+
+
+ bulb.addEventListener(`dblclick`,turnOffLight)
+
+
+
+  </script>
+</body>
+</html>
